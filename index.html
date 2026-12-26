@@ -90,6 +90,18 @@
     @media(max-width:900px){.site-nav{min-height:72px}.primary-nav{gap:14px;font-size:12px}.primary-nav .nav-contact{padding:10px 12px;margin-left:0}}
     @media(max-width:760px){.site-nav{min-height:70px}.site-brand img{width:176px;max-height:54px}.menu-toggle{display:block}.primary-nav{display:none;position:absolute;top:calc(100% + 4px);left:0;right:0;padding:12px;background:#fff;border:1px solid #e0e8e2;border-radius:12px;box-shadow:0 16px 35px rgba(22,42,30,.14);align-items:stretch;gap:0;flex-direction:column;font-size:15px}.primary-nav.is-open{display:flex}.primary-nav a{padding:12px 10px;border-bottom:1px solid #edf1ee}.primary-nav a:last-child{border-bottom:0}.primary-nav .nav-contact{margin:10px 0 0;text-align:center}.landing-hero{padding:18px 0 30px}.landing-title{font-size:clamp(32px,8vw,42px);line-height:1.02;margin:4px 8px 12px}.title-marker{margin:0 8px 4px}.hero-photo{height:clamp(150px,38vw,205px);margin:0 -16px 12px;background-position:center 58%}.hero-service-cards{gap:7px;margin:10px 0 16px}.service-card{min-height:116px;padding:10px 6px;border-radius:10px;gap:7px}.service-card .service-icon{width:48px;height:48px}.service-card .service-icon svg{width:29px;height:29px}.service-card strong{font-size:13px}.intro-panel{padding:12px 13px 12px;font-size:13.5px;line-height:1.42}.landing-actions{margin-top:16px;gap:8px}.landing-actions .btn{font-size:12px;min-height:42px;padding:9px 10px}}
     @media(max-width:380px){.site-brand img{width:158px}.landing-title{font-size:31px}.service-card{min-height:112px}.service-card strong{font-size:11.5px}.intro-panel{font-size:12.5px}}
+    .value .section-head{display:block}
+    .value .section-desc{max-width:920px;margin-top:16px}
+    .value-lead{max-width:1000px;color:var(--muted);font-size:15px;line-height:1.6;margin:24px 0}
+    .value-pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;margin:0 0 24px;padding:8px 4px;border:1px solid var(--line);border-radius:11px;background:#fff}
+    .value-pillar{min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-right:1px solid var(--line);color:var(--ink);font-size:clamp(11px,1vw,14px);font-weight:600;white-space:nowrap}
+    .value-pillar:last-child{border-right:0}
+    .value-pillar svg{width:21px;height:21px;stroke:#367b50;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .value .value-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .value .value-card{padding:22px}
+    .value .value-card b{font-size:15px;line-height:1.3}
+    .value .value-card p{font-size:13px;line-height:1.55}
+    @media(max-width:520px){.value .value-list{grid-template-columns:1fr}.value-lead{font-size:14px;margin:18px 0}.value-pillars{margin-bottom:18px;padding:6px 2px}.value-pillar{font-size:10px;min-height:54px}.value-pillar svg{width:19px;height:19px}.value .value-card{padding:18px}}
   </style>
 </head>
 <body>
@@ -121,7 +133,29 @@
   </div>
 </section>
 <div class="proof"><div class="wrap proof-inner"><div class="proof-item">Études & enquêtes<span>Produire des connaissances utiles</span></div><div class="proof-item">Diagnostic & analyse<span>Comprendre les besoins et les dynamiques</span></div><div class="proof-item">Expertise & conseil<span>Évaluation, préconisations et accompagnement aux changements</span></div></div></div>
-<section class="value" id="utilite"><div class="wrap"><div class="section-head"><div><div class="kicker">À quoi ça sert ?</div><h2>La valeur ajoutée de la sociologie</h2></div><p class="section-desc">Un regard structuré sur les situations, les pratiques et les organisations pour dépasser les impressions et mieux comprendre les enjeux.</p></div><div class="value-grid"><p class="value-copy">La sociologie permet d'analyser le fonctionnement réel des organisations et des dispositifs, en tenant compte des expériences et des points de vue des personnes concernées. Elle aide à mettre en évidence les besoins, les contraintes, les écarts entre les objectifs et les pratiques, ainsi que les effets des actions menées.</p><div class="value-list"><article class="value-card"><b>Objectiver les situations</b><p>Appuyer l'analyse sur des données recueillies et croisées, plutôt que sur de seules impressions.</p></article><article class="value-card"><b>Identifier les besoins</b><p>Faire émerger les attentes, les usages et les difficultés rencontrées par les différents acteurs.</p></article><article class="value-card"><b>Comprendre les pratiques</b><p>Analyser les logiques d'acteurs, les fonctionnements et les dynamiques collectives.</p></article><article class="value-card"><b>Éclairer les décisions</b><p>Fournir des constats et des recommandations pour prioriser, ajuster et améliorer les actions.</p></article></div></div></div></section>
+<section class="value" id="utilite">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">À quoi ça sert ?</div><h2>La valeur ajoutée de la sociologie</h2></div>
+      <p class="section-desc">Une approche scientifique et empirique fondée sur l'observation et l'analyse des faits sociaux, des pratiques et des dynamiques organisationnelles, afin de rendre compte des situations étudiées et d'en identifier les enjeux.</p>
+    </div>
+    <p class="value-lead">La sociologie permet d'analyser les faits sociaux, les pratiques et les relations entre acteurs en les replaçant dans leur contexte social et organisationnel. Elle contribue à mettre en évidence les dynamiques à l'œuvre, les logiques d'action et les enjeux qui traversent les situations étudiées. Elle apporte ainsi des éléments de compréhension et d'analyse pour éclairer les décisions et accompagner l'évolution des actions et des pratiques.</p>
+    <div class="value-pillars" aria-label="Comprendre, analyser, éclairer et accompagner">
+      <div class="value-pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m15.6 15.6 4.1 4.1"/></svg><span>Comprendre</span></div>
+      <div class="value-pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V12m5 7V8m5 11V5m5 14V3"/><path d="m4 8 5-3 5 1 5-4"/></svg><span>Analyser</span></div>
+      <div class="value-pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6m-5 3h4m-5-6a7 7 0 1 1 6 0c-.8.6-1 1.1-1 2H10c0-.9-.2-1.4-1-2Z"/></svg><span>Éclairer</span></div>
+      <div class="value-pillar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2 5.2-2.2Z"/></svg><span>Accompagner</span></div>
+    </div>
+    <div class="value-list">
+      <article class="value-card"><b>Comprendre les réalités sociales</b><p>Analyser les phénomènes sociaux en tenant compte de leur contexte et des facteurs qui interviennent dans leur construction. L'approche sociologique permet de dépasser les idées reçues et de mettre en évidence des réalités parfois peu visibles.</p></article>
+      <article class="value-card"><b>Prendre en compte les expériences des acteurs</b><p>Recueillir et analyser les points de vue, les pratiques et les expériences des personnes concernées. Cette démarche permet de mieux comprendre leurs besoins, leurs attentes et les difficultés rencontrées, au-delà des seules données administratives ou quantitatives.</p></article>
+      <article class="value-card"><b>Analyser les organisations et les pratiques professionnelles</b><p>Étudier le fonctionnement des organisations, les relations entre acteurs, les modes de coopération et les éventuelles tensions. Cette analyse permet de mieux comprendre les dynamiques internes et les conditions dans lesquelles les actions sont mises en œuvre.</p></article>
+      <article class="value-card"><b>Comprendre les enjeux territoriaux</b><p>Analyser les caractéristiques sociales d'un territoire, les besoins des populations et les inégalités d'accès aux ressources et aux services. Cette connaissance contribue à prendre en compte les spécificités locales dans la définition des actions.</p></article>
+      <article class="value-card"><b>Évaluer les dispositifs et leurs effets</b><p>Étudier la manière dont les dispositifs sont conçus, mis en œuvre et appropriés par les acteurs. L'évaluation sociologique permet notamment d'analyser les écarts entre les objectifs initiaux, les pratiques effectives et les effets constatés.</p></article>
+      <article class="value-card"><b>Éclairer les décisions et accompagner l'action</b><p>Produire des connaissances et des analyses pour aider les acteurs à mieux situer les problématiques rencontrées, identifier les points de vigilance et définir des pistes d'amélioration adaptées à leur contexte.</p></article>
+    </div>
+  </div>
+</section>
 <section id="prestations"><div class="wrap"><div class="section-head"><div><div class="kicker">Ce que je propose</div><h2>Des méthodes d'enquête et d'analyse issues des sciences sociales.</h2></div><p class="section-desc">Des interventions adaptées à votre contexte, à vos questions et aux réalités de vos publics.</p></div><div class="services">
 <article class="service"><span class="num">01 / ÉTUDES</span><span class="arrow">↗</span><h3>Études sociologiques & enquêtes</h3><p>Recueil et analyse de données pour comprendre les pratiques, les parcours, les représentations et les besoins : entretiens, questionnaires, observations et analyse documentaire.</p></article>
 <article class="service"><span class="num">02 / DIAGNOSTIC</span><span class="arrow">↗</span><h3>Diagnostic des organisations & des territoires</h3><p>Analyse des fonctionnements, des dynamiques collectives, des besoins et des enjeux territoriaux afin de faire émerger des constats partagés.</p></article>
