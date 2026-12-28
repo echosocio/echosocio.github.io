@@ -111,13 +111,24 @@
     #prestations .section-head h2{margin-top:0}
     #prestations .section-head .section-desc{position:relative;max-width:340px;padding:17px 20px;background:#edf4ee;border:1px solid #dce8df;border-radius:20px 20px 5px 20px;color:#365244;line-height:1.55;box-shadow:0 6px 18px rgba(20,54,34,.06)}
     #prestations .section-head .section-desc::after{content:"";position:absolute;right:-8px;top:calc(50% - 7px);width:14px;height:14px;background:#edf4ee;border-top:1px solid #dce8df;border-right:1px solid #dce8df;transform:rotate(45deg)}
-    .value .section-desc{max-width:920px;margin-top:16px}
+    #prestations .study-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;position:relative;padding-top:34px}
+    #prestations .study-flow::before{content:"";position:absolute;left:1%;right:1%;top:12px;height:1px;background:#9db5a5}
+    #prestations .study-phase{position:relative;min-width:0}
+    #prestations .study-phase::before{content:"";position:absolute;top:-27px;left:0;width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#17613e;box-shadow:0 0 0 1px #17613e}
+    #prestations .study-phase h3{margin:0 0 10px;font:600 clamp(16px,1.35vw,19px)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+    #prestations .study-phase p{margin:0 0 12px;color:var(--muted);font-size:13px;line-height:1.5}
+    #prestations .study-phase ul{margin:0;padding:0 0 0 16px;color:#303c34;font-size:12px;line-height:1.45}
+    #prestations .study-phase li{padding-left:2px;margin:0 0 4px}
+    #prestations .study-phase li::marker{color:#17613e}
+    .value .section-desc{width:100%;max-width:none;margin-top:16px;font-size:clamp(16px,1.35vw,18px);line-height:1.7}
     .value-lead{max-width:1000px;color:var(--muted);font-size:15px;line-height:1.6;margin:24px 0}
     .value .value-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
     .value .value-card{padding:22px}
     .value .value-card b{font-size:15px;line-height:1.3}
     .value .value-card p{font-size:13px;line-height:1.55}
+    @media(max-width:900px){#prestations .study-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;padding-top:0}#prestations .study-flow::before{display:none}#prestations .study-phase{padding-top:15px;border-top:1px solid #9db5a5}#prestations .study-phase::before{top:-6px}}
     @media(max-width:760px){#prestations .section-head .section-desc{max-width:none;padding:0;background:transparent;border:0;border-radius:0;color:var(--muted);box-shadow:none}#prestations .section-head .section-desc::after{display:none}}
+    @media(max-width:520px){#prestations .study-flow{grid-template-columns:1fr;gap:22px}}
     @media(max-width:520px){.value .value-list{grid-template-columns:1fr}.value-lead{font-size:14px;margin:18px 0}.value .value-card{padding:18px}}
     .contact-box{min-height:220px;position:relative;overflow:hidden;border-radius:22px;padding:38px 42px;display:flex;align-items:center;justify-content:space-between;gap:30px;color:#fff;background:linear-gradient(110deg,#105b3a,#176c47)}
     .contact-box::after{content:"";position:absolute;width:390px;height:390px;right:-65px;bottom:-280px;border-radius:50%;background:#6ca77e;opacity:.55;box-shadow:-100px -20px 0 15px #3d895e}
@@ -184,7 +195,7 @@
   <div class="wrap">
     <div class="section-head">
       <div><div class="kicker">À quoi ça sert ?</div><h2>La valeur ajoutée de la sociologie</h2></div>
-      <p class="section-desc">Une démarche d'analyse <strong>scientifique et empirique</strong> fondée sur l'étude des <strong>pratiques</strong>, des <strong>relations entre acteurs</strong> et des <strong>fonctionnements organisationnels</strong>, en tenant compte de leur <strong>environnement social et institutionnel</strong>. Elle permet de comprendre les <strong>logiques d'action</strong>, les <strong>rapports sociaux</strong> et les <strong>dynamiques collectives</strong> qui influencent les situations étudiées.</p>
+      <p class="section-desc">Une approche <strong>scientifique et empirique</strong> fondée sur l'étude des <strong>pratiques</strong>, des <strong>relations entre acteurs</strong> et des <strong>fonctionnements organisationnels</strong>, en tenant compte de leur <strong>environnement social et institutionnel</strong>. Elle permet de comprendre les <strong>logiques d'action</strong>, les <strong>rapports sociaux</strong> et les <strong>dynamiques collectives</strong> qui influencent les situations étudiées.</p>
     </div>
     <div class="approach-infographic" role="group" aria-labelledby="approach-infographic-title">
       <div class="approach-infographic-title"><h2 id="approach-infographic-title">Une démarche<br>sociologique</h2><span aria-hidden="true"></span></div>
@@ -205,13 +216,12 @@
     </div>
   </div>
 </section>
-<section id="prestations"><div class="wrap"><div class="section-head"><div><h2>Des méthodes d'enquête et d'analyse issues des sciences sociales.</h2></div><p class="section-desc">Des interventions adaptées à votre contexte, à vos questions et aux réalités de vos publics.</p></div><div class="services">
-<article class="service"><span class="num">01 / COMPRENDRE</span><span class="arrow">↗</span><h3>Comprendre les réalités sociales</h3><p>Analyser les phénomènes sociaux en tenant compte de leur contexte et des facteurs qui interviennent dans leur construction. L'approche sociologique permet de dépasser les idées reçues et de mettre en évidence des réalités parfois peu visibles.</p></article>
-<article class="service"><span class="num">02 / ÉCOUTER</span><span class="arrow">↗</span><h3>Prendre en compte les expériences des acteurs</h3><p>Recueillir et analyser les points de vue, les pratiques et les expériences des personnes concernées. Cette démarche permet de mieux comprendre leurs besoins, leurs attentes et les difficultés rencontrées, au-delà des seules données administratives ou quantitatives.</p></article>
-<article class="service"><span class="num">03 / ANALYSER</span><span class="arrow">↗</span><h3>Analyser les organisations et les pratiques professionnelles</h3><p>Étudier le fonctionnement des organisations, les relations entre acteurs, les modes de coopération et les éventuelles tensions. Cette analyse permet de mieux comprendre les dynamiques internes et les conditions dans lesquelles les actions sont mises en œuvre.</p></article>
-<article class="service"><span class="num">04 / TERRITOIRES</span><span class="arrow">↗</span><h3>Comprendre les enjeux territoriaux</h3><p>Analyser les caractéristiques sociales d'un territoire, les besoins des populations et les inégalités d'accès aux ressources et aux services. Cette connaissance contribue à prendre en compte les spécificités locales dans la définition des actions.</p></article>
-<article class="service"><span class="num">05 / ÉVALUER</span><span class="arrow">↗</span><h3>Évaluer les dispositifs et leurs effets</h3><p>Étudier la manière dont les dispositifs sont conçus, mis en œuvre et appropriés par les acteurs. L'évaluation sociologique permet notamment d'analyser les écarts entre les objectifs initiaux, les pratiques effectives et les effets constatés.</p></article>
-<article class="service"><span class="num">06 / ACCOMPAGNER</span><span class="arrow">↗</span><h3>Éclairer les décisions et accompagner l'action</h3><p>Produire des connaissances et des analyses pour aider les acteurs à mieux situer les problématiques rencontrées, identifier les points de vigilance et définir des pistes d'amélioration adaptées à leur contexte.</p></article>
+<section id="prestations"><div class="wrap"><div class="section-head"><div><h2>Des méthodes d'enquête et d'analyse issues des sciences sociales.</h2></div><p class="section-desc">Des interventions adaptées à votre contexte, à vos questions et aux réalités de vos publics.</p></div>
+<div class="study-flow" aria-label="Les quatre étapes d'une enquête sociologique">
+  <article class="study-phase"><h3>Construire la démarche d’enquête</h3><p>Définir la problématique, préciser les objectifs de l’étude et construire un cadre d’analyse adapté à la situation étudiée.</p><ul><li>Définition des objectifs et formulation des questions de recherche</li><li>Recherche documentaire</li><li>Construction de la problématique</li></ul></article>
+  <article class="study-phase"><h3>Recueillir les données</h3><p>Mobiliser les outils d’enquête adaptés pour observer les situations, recueillir les expériences et documenter les pratiques des acteurs.</p><ul><li>Entretiens individuels et collectifs</li><li>Questionnaires</li><li>Observations de terrain</li><li>Analyse documentaire</li></ul></article>
+  <article class="study-phase"><h3>Analyser et interpréter</h3><p>Traiter et mettre en perspective les données recueillies pour identifier les régularités, les différences de situations et les dynamiques sociales.</p><ul><li>Analyse thématique et analyse de contenu</li><li>Traitement statistique</li><li>Croisement des sources</li></ul></article>
+  <article class="study-phase"><h3>Restituer les résultats</h3><p>Présenter les résultats de l’étude, apporter des éléments de compréhension et dégager des enseignements utiles aux organisations.</p><ul><li>Rapports d’étude et synthèses</li><li>Restitutions orales</li><li>Préconisations</li></ul></article>
 </div>
 </div></section>
 <section class="sectors" id="secteurs"><div class="wrap"><div class="section-head"><div><div class="kicker">Terrains d'intervention</div><h2>Des approches adaptées à vos réalités.</h2></div><p class="section-desc">Un regard sociologique mobilisable dans des environnements variés, au plus près des enjeux des acteurs.</p></div><div class="sector-grid"><div class="sector"><div><small>01</small>Collectivités territoriales</div></div><div class="sector"><div><small>02</small>Associations & structures de l'ESS</div></div><div class="sector"><div><small>03</small>Établissements publics</div></div><div class="sector"><div><small>04</small>Éducation & formation</div></div><div class="sector"><div><small>05</small>Santé & secteur social</div></div><div class="sector"><div><small>06</small>Recherche & bureaux d'études</div></div><div class="sector"><div><small>07</small>Entreprises & organisations</div></div><div class="sector"><div><small>08</small>Territoires & politiques publiques</div></div></div></div></section>
