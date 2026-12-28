@@ -117,10 +117,17 @@
     .contact-box::after{content:"";position:absolute;width:390px;height:390px;right:-65px;bottom:-280px;border-radius:50%;background:#6ca77e;opacity:.55;box-shadow:-100px -20px 0 15px #3d895e}
     .contact-copy{position:relative;z-index:1}.contact-copy h2{margin:0 0 8px;max-width:590px;font:500 clamp(31px,4vw,47px)/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.04em;color:#fff}
     .contact-copy p{margin:0 0 20px;font-size:15px;color:#f0f7f1}
-    .contact-art{position:relative;z-index:1;width:150px;flex:0 0 auto}.contact-art svg{width:100%;height:auto;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-    .contact-box .contact-cta{position:relative;z-index:1;background:#fff;border-color:#fff;color:var(--ink);border-radius:999px;padding:14px 24px;font-weight:700}
-    .contact-box .contact-cta:hover{background:var(--pale);color:var(--ink)}
-    @media(max-width:760px){.hero-service-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hero-service-cards .service-card{min-height:132px}.contact{padding:30px 0 42px}.contact-box{min-height:0;padding:28px 24px;flex-direction:column;align-items:stretch;gap:20px}.contact-art{width:120px;align-self:flex-end}}
+    .contact-form{position:relative;z-index:1;flex:1;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}
+    .contact-form .form-field{display:block;min-width:0}.contact-form .form-field.full{grid-column:1/-1}
+    .contact-form label{display:block;margin:0 0 5px;color:#f0f7f1;font-size:12px;font-weight:700}
+    .contact-form input,.contact-form textarea{display:block;width:100%;border:1px solid #d5e0d8;border-radius:8px;padding:11px 12px;background:#fff;color:var(--ink);font:inherit;font-size:14px}
+    .contact-form input{min-height:44px}.contact-form textarea{min-height:132px;resize:vertical;line-height:1.45}
+    .contact-form input:focus,.contact-form textarea:focus{outline:2px solid #b9dfc4;outline-offset:2px}
+    .contact-form .contact-cta{grid-column:1/-1;justify-self:start;min-height:44px;border-radius:999px;padding:11px 22px;background:#fff;border-color:#fff;color:var(--ink);font-weight:700;cursor:pointer}
+    .contact-form .contact-cta:hover{background:var(--pale);color:var(--ink)}
+    .contact-form-note{grid-column:1/-1;margin:-2px 0 0;color:#e5f1e7;font-size:12px;line-height:1.45}
+    .contact-mobile-cta{display:none}
+    @media(max-width:760px){.hero-service-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hero-service-cards .service-card{min-height:132px}.contact{padding:30px 0 42px}.contact-box{min-height:0;padding:28px 24px;flex-direction:column;align-items:stretch;gap:20px}.contact-form{display:none}.contact-mobile-cta{display:inline-flex;align-self:flex-start;background:#fff;border-color:#fff;color:var(--ink);border-radius:999px;padding:14px 24px;font-weight:700}.contact-mobile-cta:hover{background:var(--pale);color:var(--ink)}}
     @media(max-width:760px){.hero-service-cards .service-card:nth-child(3){border-color:#08713f;background:linear-gradient(145deg,#087443,#00663a);color:#fff}.hero-service-cards .service-card:nth-child(3) strong::after{background:#fff}.hero-service-cards .service-card:nth-child(3) p{color:#f3f8f4}.hero-service-cards .service-card:nth-child(4){border-color:#252a27;background:#fff;color:#27312b}.hero-service-cards .service-card:nth-child(4) strong::after{background:#08713f}.hero-service-cards .service-card:nth-child(4) p{color:#45524a}}
   </style>
 </head>
@@ -130,7 +137,7 @@
     <a class="site-brand" href="#accueil" aria-label="EchoSocio, accueil"><img src="logo-etudes-sociologiques.webp" alt="EchoSocio — Études sociologiques"></a>
     <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
     <nav class="primary-nav" id="primary-navigation" aria-label="Navigation principale">
-      <a href="#accueil">Accueil</a><a href="#utilite">À quoi ça sert ?</a><a href="#prestations">Prestations</a><a href="#etapes">Les étapes</a><a href="a-propos.html">À propos</a><a class="nav-contact" href="mailto:echosocio@gmail.com?subject=Demande%20de%20renseignement">Parlons de votre projet ↗</a>
+      <a href="#accueil">Accueil</a><a href="#utilite">À quoi ça sert ?</a><a href="#prestations">Prestations</a><a href="#etapes">Les étapes</a><a href="a-propos.html">À propos</a><a class="nav-contact" href="mailto:karen.millas@gmail.com?subject=Demande%20de%20renseignement">Parlons de votre projet ↗</a>
     </nav>
   </div>
 </header>
@@ -169,7 +176,7 @@
     </div>
     <div class="landing-actions">
       <a class="btn" href="#prestations">Découvrir les prestations <span aria-hidden="true">→</span></a>
-      <a class="btn" href="mailto:echosocio@gmail.com?subject=Demande%20de%20renseignement">Me contacter</a>
+      <a class="btn" href="mailto:karen.millas@gmail.com?subject=Demande%20de%20renseignement">Me contacter</a>
     </div>
   </div>
 </section>
@@ -213,14 +220,33 @@
       <div class="contact-copy">
         <h2>Discutons de votre projet</h2>
         <p>Vous avez une question, un besoin, un projet ?<br>N’hésitez pas à prendre contact.</p>
-        <a class="btn contact-cta" href="mailto:echosocio@gmail.com?subject=Demande%20de%20renseignement">Prendre contact <span aria-hidden="true">→</span></a>
+        <a class="btn contact-mobile-cta" href="mailto:karen.millas@gmail.com?subject=Demande%20de%20renseignement">Prendre contact <span aria-hidden="true">→</span></a>
       </div>
-      <div class="contact-art" aria-hidden="true"><svg viewBox="0 0 150 120"><path d="M22 18 17 7m26 12 4-13m-27 38H7"/><path d="M25 35c0-16 17-27 42-27s42 11 42 27-17 27-42 27H49L31 75l4-17c-6-6-10-14-10-23Z"/><circle cx="51" cy="35" r="3" fill="#fff"/><circle cx="67" cy="35" r="3" fill="#fff"/><circle cx="83" cy="35" r="3" fill="#fff"/><path d="M76 70c5 13 17 20 34 20h8l14 12-3-16c7-5 11-11 11-19 0-12-10-21-26-23"/></svg></div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-field">
+          <label for="contact-name">Votre nom</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-email">Votre adresse e-mail</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field full">
+          <label for="contact-subject">Objet</label>
+          <input id="contact-subject" name="subject" type="text" required>
+        </div>
+        <div class="form-field full">
+          <label for="contact-message">Votre message</label>
+          <textarea id="contact-message" name="message" required></textarea>
+        </div>
+        <button class="btn contact-cta" type="submit">Préparer le message <span aria-hidden="true">→</span></button>
+        <p class="contact-form-note">Votre application de messagerie s’ouvrira avec le message prêt à envoyer.</p>
+      </form>
     </div>
   </div>
 </section>
 </main>
-<footer><div class="wrap foot"><strong>EchoSocio</strong><span>Toulouse · Occitanie · Nouvelle-Aquitaine · <a href="mailto:echosocio@gmail.com?subject=Demande%20de%20renseignement">Contact</a> · Coordonnées et mentions légales à compléter</span></div></footer>
+<footer><div class="wrap foot"><strong>EchoSocio</strong><span>Toulouse · Occitanie · Nouvelle-Aquitaine · <a href="mailto:karen.millas@gmail.com?subject=Demande%20de%20renseignement">Contact</a> · Coordonnées et mentions légales à compléter</span></div></footer>
 <script>
   const menuToggle = document.querySelector('.menu-toggle');
   const primaryNav = document.querySelector('.primary-nav');
@@ -245,6 +271,22 @@
     });
     window.addEventListener('resize', () => {
       if (window.innerWidth > 760) closeMenu();
+    });
+  }
+  const contactForm = document.querySelector('#contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const formData = new FormData(contactForm);
+      const subject = String(formData.get('subject') || 'Demande de contact EchoSocio');
+      const body = [
+        `Nom : ${formData.get('name')}`,
+        `Adresse e-mail : ${formData.get('email')}`,
+        '',
+        'Message :',
+        String(formData.get('message') || '')
+      ].join('\n');
+      window.location.href = `mailto:karen.millas@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 </script>
