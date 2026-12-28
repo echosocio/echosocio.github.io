@@ -223,23 +223,11 @@
       </div>
       <form class="contact-form" id="contact-form">
         <div class="form-field">
-          <label for="contact-name">Votre nom</label>
-          <input id="contact-name" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div class="form-field">
           <label for="contact-email">Votre adresse e-mail</label>
           <input id="contact-email" name="email" type="email" autocomplete="email" required>
         </div>
-        <div class="form-field full">
-          <label for="contact-subject">Objet</label>
-          <input id="contact-subject" name="subject" type="text" required>
-        </div>
-        <div class="form-field full">
-          <label for="contact-message">Votre message</label>
-          <textarea id="contact-message" name="message" required></textarea>
-        </div>
-        <button class="btn contact-cta" type="submit">Préparer le message <span aria-hidden="true">→</span></button>
-        <p class="contact-form-note">Votre application de messagerie s’ouvrira avec le message prêt à envoyer.</p>
+        <button class="btn contact-cta" type="submit">Envoyer un e-mail <span aria-hidden="true">→</span></button>
+        <p class="contact-form-note">Votre messagerie s’ouvrira avec EchoSocio comme destinataire et votre adresse ajoutée au message. Vous pourrez alors l’envoyer.</p>
       </form>
     </div>
   </div>
@@ -277,15 +265,10 @@
     contactForm.addEventListener('submit', (event) => {
       event.preventDefault();
       const formData = new FormData(contactForm);
-      const subject = String(formData.get('subject') || 'Demande de contact EchoSocio');
-      const body = [
-        `Nom : ${formData.get('name')}`,
-        `Adresse e-mail : ${formData.get('email')}`,
-        '',
-        'Message :',
-        String(formData.get('message') || '')
-      ].join('\n');
-      window.location.href = `mailto:karen.millas@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const email = String(formData.get('email') || '');
+      const subject = 'Demande de contact EchoSocio';
+      const body = `Bonjour,\n\nJe souhaite prendre contact avec vous.\n\nMon adresse e-mail : ${email}`;
+      window.location.href = `mailto:echosocio@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 </script>
