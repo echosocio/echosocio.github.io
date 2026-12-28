@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez le parcours et l'expertise sociologique d'EchoSocio.">
+  <title>À propos — EchoSocio, études sociologiques</title>
+  <style>
+    :root{--ink:#171c1a;--green:#17613e;--line:#e2e8e3;--muted:#59645d;--pale:#edf4ee}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid #e8eee9}
+    .site-nav{width:min(1360px,calc(100% - 12px));min-height:110px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative}
+    .site-brand{display:flex;align-items:center;flex:0 0 auto}
+    .site-brand img{display:block;width:320px;height:auto;max-height:100px;object-fit:contain;object-position:left center}
+    .primary-nav{display:flex;align-items:center;gap:24px;font-size:13px;color:#303833}
+    .primary-nav a:hover,.primary-nav a[aria-current="page"]{color:#287b4b}
+    .primary-nav .nav-contact{border:1px solid #171c1a;border-radius:8px;padding:12px 16px;font-weight:650;margin-left:12px}
+    .menu-toggle{display:none;border:0;background:transparent;color:var(--green);padding:10px;border-radius:7px;cursor:pointer}
+    .menu-toggle span{display:block;width:23px;height:2px;margin:5px 0;background:currentColor;border-radius:2px}
+    main{padding:80px 0 96px}
+    .about-page{position:relative;overflow:hidden}
+    .about-page::before{content:"";position:absolute;z-index:-1;width:420px;height:420px;left:-250px;top:100px;border-radius:50%;background:#eef6ef}
+    .about-copy{max-width:920px;margin:0 auto}
+    .kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#367b50;font-weight:750}
+    h1{max-width:850px;margin:14px 0 36px;font:500 clamp(31px,4.2vw,48px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+    .about-copy p{margin:0 0 24px;color:var(--muted);font-size:clamp(16px,1.35vw,18px);line-height:1.75}
+    .about-copy strong{color:var(--ink);font-weight:700}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:20px;align-items:center}
+    @media(max-width:1000px){.site-nav{min-height:80px;gap:14px}.site-brand img{width:230px;max-height:65px}.primary-nav{gap:10px;font-size:11px}.primary-nav .nav-contact{padding:8px 10px;margin-left:0}}
+    @media(max-width:760px){.site-nav{min-height:70px}.site-brand img{width:190px;max-height:58px}.menu-toggle{display:block}.primary-nav{display:none;position:absolute;top:calc(100% + 4px);left:0;right:0;padding:12px;background:#fff;border:1px solid #e0e8e2;border-radius:12px;box-shadow:0 16px 35px rgba(22,42,30,.14);align-items:stretch;gap:0;flex-direction:column;font-size:15px}.primary-nav.is-open{display:flex}.primary-nav a{padding:12px 10px;border-bottom:1px solid #edf1ee}.primary-nav a:last-child{border-bottom:0}.primary-nav .nav-contact{margin:10px 0 0;text-align:center}main{padding:52px 0 64px}.about-copy{max-width:none}.about-copy p{font-size:16px;line-height:1.65}.foot{display:block}.foot span{display:block;margin-top:8px}}
+    @media(max-width:520px){.wrap{width:min(100% - 32px,1160px)}.site-brand img{width:170px}.about-page::before{width:270px;height:270px;left:-200px;top:80px}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-nav">
+    <a class="site-brand" href="index.html#accueil" aria-label="EchoSocio, accueil"><img src="logo-etudes-sociologiques.webp" alt="EchoSocio — Études sociologiques"></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-navigation" aria-label="Navigation principale">
+      <a href="index.html#accueil">Accueil</a><a href="index.html#utilite">À quoi ça sert ?</a><a href="index.html#prestations">Prestations</a><a href="index.html#etapes">Les étapes</a><a href="a-propos.html" aria-current="page">À propos</a><a class="nav-contact" href="index.html#contact">Parlons de votre projet ↗</a>
+    </nav>
+  </div>
+</header>
+<main class="about-page">
+  <div class="wrap">
+    <div class="about-copy">
+      <div class="kicker">À propos</div>
+      <h1>Mon parcours et mon expertise</h1>
+      <p>Sociologue indépendante, formée à la recherche-action et diplômée d’un Master en Sociologie des organisations et de l’action publique, je propose mon expertise auprès des entreprises, des administrations publiques et parapubliques ainsi que des associations.</p>
+      <p>Je mobilise les sciences sociales pour analyser les faits sociaux et mettre en évidence les logiques d’action, les dynamiques collectives et les enjeux sociaux, organisationnels et territoriaux qui traversent les situations étudiées.</p>
+      <p>Mon parcours comprend notamment une expérience de recherche auprès de Toulouse Métropole, consacrée aux tensions et aux enjeux liés aux métiers de l’informatique, ainsi qu’une démarche de recherche-action menée dans le cadre du Projet éducatif communautaire de Gaillac-Graulhet (enquêtes auprès d’élus, d’acteurs locaux et de jeunes du territoire).</p>
+      <p>Mes domaines de spécialisation couvrent plusieurs champs de la sociologie, notamment l’éducation, le travail, l’action publique, la santé, le social, le genre et les usages du numérique. Mon approche associe rigueur méthodologique, écoute du terrain et attention portée aux réalités concrètes des personnes, des groupes et des organisations.</p>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap foot"><strong>EchoSocio</strong><span>Toulouse · Occitanie · Nouvelle-Aquitaine · <a href="index.html#contact">Contact</a></span></div></footer>
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const primaryNav = document.querySelector('.primary-nav');
+  if (menuToggle && primaryNav) {
+    menuToggle.addEventListener('click', () => {
+      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
+      primaryNav.classList.toggle('is-open', !isOpen);
+    });
+  }
+</script>
+</body>
+</html>
