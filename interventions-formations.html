@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interventions et formations sociologiques pour les entreprises et les organisations : égalité de genre, discriminations, pratiques professionnelles et dynamiques collectives.">
+  <title>Interventions et formations — EchoSocio</title>
+  <style>
+    :root{--ink:#171c1a;--green:#17613e;--line:#e2e8e3;--muted:#59645d;--pale:#edf4ee;--paper:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid #e8eee9}
+    .site-nav{width:min(1360px,calc(100% - 12px));min-height:110px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative}
+    .site-brand{display:flex;align-items:center;flex:0 0 auto}
+    .site-brand img{display:block;width:320px;height:auto;max-height:100px;object-fit:contain;object-position:left center}
+    .primary-nav{display:flex;align-items:center;gap:24px;font-size:13px;color:#303833}
+    .primary-nav a:hover,.primary-nav a[aria-current="page"]{color:#287b4b}
+    .primary-nav .nav-contact{border:1px solid var(--ink);border-radius:8px;padding:12px 16px;font-weight:650;margin-left:12px}
+    .menu-toggle{display:none;border:0;background:transparent;color:var(--green);padding:10px;border-radius:7px;cursor:pointer}
+    .menu-toggle span{display:block;width:23px;height:2px;margin:5px 0;background:currentColor;border-radius:2px}
+    main{padding:68px 0 86px;position:relative;overflow:hidden}
+    main::before{content:"";position:absolute;z-index:-1;width:420px;height:420px;left:-250px;top:100px;border-radius:50%;background:#eef6ef}
+    .page-intro{max-width:900px;margin:0 auto 42px}
+    .kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#367b50;font-weight:750}
+    h1{max-width:850px;margin:14px 0 18px;font:500 clamp(31px,4.2vw,48px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+    .page-intro p{max-width:820px;margin:0;color:var(--muted);font-size:clamp(16px,1.35vw,18px);line-height:1.7}
+    .theme-heading{margin:0 0 18px;font:500 clamp(25px,3vw,34px)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+    .theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .theme-card{padding:25px 26px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(20,54,34,.045)}
+    .theme-card .num{display:block;margin-bottom:12px;color:#367b50;font-size:11px;font-weight:800;letter-spacing:.12em}
+    .theme-card h3{margin:0 0 8px;font:600 21px/1.25 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+    .theme-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+    .format-panel{margin-top:42px;padding:30px;background:var(--pale);border:1px solid #dfe9e1;border-radius:12px}
+    .format-panel h2{margin:0 0 10px;font:500 27px/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+    .format-panel>p{max-width:820px;margin:0;color:var(--muted);font-size:14px}
+    .format-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+    .format-item{padding:15px 16px;background:#fff;border:1px solid #dfe9e1;border-radius:8px;font-size:14px;font-weight:650}
+    .contact-link{display:inline-flex;align-items:center;gap:9px;margin-top:28px;padding:13px 19px;border-radius:8px;background:#14613e;color:#fff;font-size:14px;font-weight:700}
+    .contact-link:hover{background:#0f472e}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:20px;align-items:center}
+    @media(max-width:1000px){.site-nav{min-height:80px;gap:14px}.site-brand img{width:230px;max-height:65px}.primary-nav{gap:10px;font-size:11px}.primary-nav .nav-contact{padding:8px 10px;margin-left:0}}
+    @media(max-width:760px){.site-nav{min-height:70px}.site-brand img{width:190px;max-height:58px}.menu-toggle{display:block}.primary-nav{display:none;position:absolute;top:calc(100% + 4px);left:0;right:0;padding:12px;background:#fff;border:1px solid #e0e8e2;border-radius:12px;box-shadow:0 16px 35px rgba(22,42,30,.14);align-items:stretch;gap:0;flex-direction:column;font-size:15px}.primary-nav.is-open{display:flex}.primary-nav a{padding:12px 10px;border-bottom:1px solid #edf1ee}.primary-nav a:last-child{border-bottom:0}.primary-nav .nav-contact{margin:10px 0 0;text-align:center}main{padding:48px 0 60px}.page-intro{margin-bottom:32px}.theme-grid{grid-template-columns:1fr}.format-panel{padding:24px;margin-top:30px}.format-list{grid-template-columns:1fr}.foot{display:block}.foot span{display:block;margin-top:8px}}
+    @media(max-width:520px){.wrap{width:min(100% - 32px,1160px)}.site-brand img{width:170px}.theme-card{padding:21px}.theme-card h3{font-size:19px}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-nav">
+    <a class="site-brand" href="index.html#accueil" aria-label="EchoSocio, accueil"><img src="logo-etudes-sociologiques.webp" alt="EchoSocio — Études sociologiques"></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-navigation" aria-label="Navigation principale">
+      <a href="index.html#accueil">Accueil</a><a href="index.html#utilite">À quoi ça sert ?</a><a href="index.html#prestations">Prestations</a><a href="interventions-formations.html" aria-current="page">Interventions et formations</a><a href="a-propos.html">À propos</a><a class="nav-contact" href="index.html#contact">Parlons de votre projet ↗</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <header class="page-intro">
+      <div class="kicker">Interventions et formations</div>
+      <h1>Des temps d’échange pour comprendre les pratiques et faire évoluer les organisations.</h1>
+      <p>Je propose des interventions et des formations construites avec les entreprises et les organisations, à partir de leurs réalités de travail. Les sciences sociales apportent des repères pour analyser les situations, ouvrir la discussion et réfléchir à des pistes d’action adaptées.</p>
+    </header>
+    <section aria-labelledby="themes-title">
+      <h2 class="theme-heading" id="themes-title">Quelques thèmes possibles</h2>
+      <div class="theme-grid">
+        <article class="theme-card"><span class="num">01 / ÉGALITÉ</span><h3>Les inégalités de genre au travail</h3><p>Repérer comment les normes et les pratiques professionnelles influencent les parcours, les relations de travail et la répartition des rôles. Échanger sur les leviers d’évolution possibles dans l’organisation.</p></article>
+        <article class="theme-card"><span class="num">02 / DISCRIMINATIONS</span><h3>Comprendre les mécanismes de discrimination</h3><p>Analyser les situations et les pratiques qui peuvent produire des inégalités de traitement, puis identifier des points de vigilance dans les relations de travail et les fonctionnements collectifs.</p></article>
+        <article class="theme-card"><span class="num">03 / COLLECTIF</span><h3>Coopération et dynamiques d’équipe</h3><p>Comprendre les rôles, les habitudes, les relations et les tensions qui façonnent le travail collectif, afin de soutenir la coopération au quotidien.</p></article>
+        <article class="theme-card"><span class="num">04 / TRANSFORMATIONS</span><h3>Accompagner les changements organisationnels</h3><p>Mettre en discussion les effets d’une transformation sur les métiers, les pratiques et les relations entre acteurs, et faire émerger des ajustements adaptés au contexte.</p></article>
+        <article class="theme-card"><span class="num">05 / PRATIQUES</span><h3>Analyser les pratiques professionnelles</h3><p>Prendre du recul sur les activités, les contraintes et les règles qui orientent le travail, en croisant les expériences des personnes et les enjeux de l’organisation.</p></article>
+        <article class="theme-card"><span class="num">06 / NUMÉRIQUE</span><h3>Usages du numérique et transformations du travail</h3><p>Explorer la manière dont les outils numériques transforment les activités, les coopérations, les métiers et les relations au sein des équipes.</p></article>
+      </div>
+    </section>
+    <section class="format-panel" aria-labelledby="formats-title">
+      <h2 id="formats-title">Des formats adaptés à vos besoins</h2>
+      <p>Le contenu, la durée et les modalités se définissent avec vous selon le public concerné, les objectifs et le contexte de l’organisation.</p>
+      <div class="format-list"><div class="format-item">Sensibilisation et conférences</div><div class="format-item">Ateliers participatifs</div><div class="format-item">Formations et temps d’analyse de pratiques</div></div>
+      <a class="contact-link" href="index.html#contact">Échanger sur votre besoin <span aria-hidden="true">→</span></a>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap foot"><strong>EchoSocio</strong><span>Toulouse · Occitanie · Nouvelle-Aquitaine · <a href="index.html#contact">Contact</a></span></div></footer>
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const primaryNav = document.querySelector('.primary-nav');
+  if (menuToggle && primaryNav) {
+    menuToggle.addEventListener('click', () => {
+      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
+      primaryNav.classList.toggle('is-open', !isOpen);
+    });
+  }
+</script>
+</body>
+</html>
